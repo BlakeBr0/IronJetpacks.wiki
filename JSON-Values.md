@@ -2,11 +2,11 @@ This is taken from the creative jetpack. It is recommended to copy a different j
 
 # "jetpack_type"
 
-"name": "creative", // The name of the jetpack. This name must be all lower case and have underscores for spaces. This will be used for registry names as well as localized names. The name will be formatted automatically for localized names.
+     "name": "creative", // The name of the jetpack. This name must be all lower case and have underscores for spaces. This will be used for registry names as well as localized names. The name will be formatted automatically for localized names.
     
-"disable": false, // Should this jetpack be disabled? 
+    "disable": false, // Should this jetpack be disabled? 
 
-"tier": -1, // The crafting tier of the jetpack. Start at 0 and work your way up. Tier -1 is creative.
+    "tier": -1, // The crafting tier of the jetpack. Start at 0 and work your way up. Tier -1 is creative.
 
     "color": 13572841, // The color of the jetpack and related items as an integer. https://www.rapidtables.com/web/color/RGB_Color.html
 
