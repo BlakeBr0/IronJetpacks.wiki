@@ -18,7 +18,7 @@ This is taken from the creative jetpack. It is recommended to copy a different j
 
     "force_recipes": false, // If the correct items are added to the game, and recipes still don't show up, try enabling this. Otherwise you're better off leaving this off.
 
-    "creative": true // Is the jetpack a creative tier jetpack? 
+    "creative": true // Is the jetpack a creative tier jetpack? This parameter is optional.
 
   # "jetpack_info"
 
