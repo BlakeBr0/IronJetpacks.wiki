@@ -1,4 +1,4 @@
-This is the creative jetpack. It is recommended to copy a different jetpack's JSON file and change the values as you see fit. Copying this one isn't generally the best way to go about things, so just use it as a guide.
+This is taken from the creative jetpack. It is recommended to copy a different jetpack's JSON file and change the values as you see fit. Copying this one isn't generally the best way to go about things, so just use it as a guide.
 
   # "jetpack_type"
 
