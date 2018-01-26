@@ -41,4 +41,3 @@ This is the creative jetpack. It is recommended to copy a different jetpack's JS
     "sprint_speed_multi": 2.0, // How much faster the player should fly when sprinting while flying forwards.
 
     "sprint_fuel_multi": 0.0 // How much more fuel should the jetpack use while sprinting.
- `
