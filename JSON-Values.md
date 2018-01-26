@@ -1,7 +1,6 @@
 This is the creative jetpack. It is recommended to copy a different jetpack's JSON file and change the values as you see fit. Copying this one isn't generally the best way to go about things, so just use it as a guide.
 
-{
-  "jetpack_type": {
+  #"jetpack_type"
 
     "name": "creative", // The name of the jetpack. This name must be all lower case and have underscores for spaces. This will be used for registry names as well as localized names. The name will be formatted automatically for localized names.
     
@@ -23,7 +22,7 @@ This is the creative jetpack. It is recommended to copy a different jetpack's JS
 
   },
 
-  "jetpack_info"
+  #"jetpack_info"
 
  // NOTE: Most of these stats are kinda confusing, so you're better off using ones from a default jetpack and slightly modifying if you understand the difference. Comparing multiple jetpacks helps obviously.
 
