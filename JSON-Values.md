@@ -23,7 +23,10 @@ This is the creative jetpack. It is recommended to copy a different jetpack's JS
 
   },
 
-  "jetpack_info": { // NOTE: Most of these stats are kinda confusing, so you're better off using ones from a default jetpack and slightly modifying if you understand the difference. Comparing multiple jetpacks helps obviously.
+  "jetpack_info"
+
+ // NOTE: Most of these stats are kinda confusing, so you're better off using ones from a default jetpack and slightly modifying if you understand the difference. Comparing multiple jetpacks helps obviously.
+
     "capacity": 0, // How much FE this jetpack should hold.
 
     "usage": 0, // How much FE this jetpack should use when flying/hovering.
