@@ -20,11 +20,9 @@ This is the creative jetpack. It is recommended to copy a different jetpack's JS
 
     "creative": true // Is the jetpack a creative tier jetpack? 
 
-  },
-
   # "jetpack_info"
 
- // NOTE: Most of these stats are kinda confusing, so you're better off using ones from a default jetpack and slightly modifying if you understand the difference. Comparing multiple jetpacks helps obviously.
+ NOTE: Most of these stats are kinda confusing, so you're better off using ones from a default jetpack and slightly modifying if you understand the difference. Comparing multiple jetpacks helps obviously.
 
     "capacity": 0, // How much FE this jetpack should hold.
 
@@ -43,7 +41,4 @@ This is the creative jetpack. It is recommended to copy a different jetpack's JS
     "sprint_speed_multi": 2.0, // How much faster the player should fly when sprinting while flying forwards.
 
     "sprint_fuel_multi": 0.0 // How much more fuel should the jetpack use while sprinting.
-
-  }
-
-} `
+ `
