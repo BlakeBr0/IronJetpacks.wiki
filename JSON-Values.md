@@ -6,7 +6,7 @@ This is taken from the creative jetpack. It is recommended to copy a different j
     
     "disable": false, // Should this jetpack be disabled? 
 
-    "tier": -1, // The crafting tier of the jetpack. Start at 0 and work your way up. Tier -1 is creative.
+    "tier": -1, // The crafting tier of the jetpack. Make sure there is at least 1 jetpack per tier, in succession (ex 1, 2, 3 all have at least one jetpack). Tier -1 is creative.
 
     "color": 13572841, // The color of the jetpack and related items as an integer. https://www.rapidtables.com/web/color/RGB_Color.html
 
