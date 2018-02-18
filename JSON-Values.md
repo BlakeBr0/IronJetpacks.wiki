@@ -28,7 +28,7 @@ This is taken from the creative jetpack. It is recommended to copy a different j
 
     "usage": 0, // How much FE this jetpack should use when flying/hovering.
 
-    "speed_vertical": 1.03, // How fast the jetpack should fly upwards. It is recommended to use the 
+    "speed_vertical": 1.03, // How fast the jetpack should fly upwards.
 
     "accel_vertical": 0.17, // How fast the initial takeoff is.
 
